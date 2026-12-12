@@ -1,0 +1,384 @@
+@import "tailwindcss";
+
+/* Design tokens ONEAD (Tailwind v4 @theme) */
+@theme {
+  /* Marque : bleu = eau potable / réseau ; vert = assainissement / environnement. */
+  --color-onead-primary: #0877BE;        /* bleu ONEAD — eau (texte sur blanc ≈ 4.8:1, AA) */
+  --color-onead-primary-dark: #065A91;   /* bleu profond — survols, dégradés, texte appuyé */
+  --color-onead-secondary: #2BA6E0;      /* azur clair — compagnon du bleu */
+  --color-onead-green: #55B72C;          /* vert ONEAD — assainissement (fonds et icônes, pas en texte sur blanc) */
+  --color-onead-green-dark: #367C1A;     /* vert profond — texte vert sur blanc (≈ 5.2:1, AA) + survols */
+  /* Teintes claires — fonds de sections, puces, survols */
+  --color-onead-blue-50: #EAF5FC;
+  --color-onead-blue-100: #C9E6F6;
+  --color-onead-green-50: #EFF8E7;
+  --color-onead-green-100: #D5EFC2;
+  /* Accents drapeau : registre institutionnel uniquement (signature DG, mentions légales), jamais l'UI courante. */
+  --color-onead-flag-green: #12AD2B;
+  --color-onead-flag-red: #D7141A;
+  --color-onead-dark: #0a1628;
+  --color-onead-dark-card: #111d33;
+  --color-onead-dark-border: #1e2d4a;
+  --color-onead-light: #F7FAFC;
+  --color-onead-success: #10B981;
+  --color-onead-warning: #F59E0B;
+  --color-onead-danger: #EF4444;
+  --color-onead-info: #3B82F6;
+  --color-onead-muted: #94A3B8;
+  --font-sans: var(--font-inter), 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Base */
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 7rem; } /* header + bandeau d'alertes sticky */
+  body {
+    @apply bg-onead-light text-gray-800 font-sans antialiased;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+  ::selection { @apply bg-onead-primary text-white; }
+}
+
+/* Effet verre */
+.glass-card {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+.glass-card-dark {
+  background: rgba(17, 29, 51, 0.82);
+  backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(30, 45, 74, 0.6);
+}
+
+/* Ligne drapeau de Djibouti */
+@keyframes onead-flag-l {
+  0%   { transform: translateX(300%);  opacity: 0; }
+  15%  { opacity: 1; }
+  85%  { opacity: 1; }
+  100% { transform: translateX(-120%); opacity: 0; }
+}
+@keyframes onead-flag-r {
+  0%   { transform: translateX(-120%); opacity: 0; }
+  15%  { opacity: 1; }
+  85%  { opacity: 1; }
+  100% { transform: translateX(300%);  opacity: 0; }
+}
+/* Faisceaux statiques par défaut (sobriété institutionnelle). */
+.onead-flag-beam--l, .onead-flag-beam--r { opacity: 0.85; }
+@media (prefers-reduced-motion: reduce) {
+  .onead-flag-beam--l, .onead-flag-beam--r { animation: none; opacity: 0.85; }
+}
+
+/* Animations */
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out both;
+}
+.animate-fade-in-up {
+  animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.animate-slide-in-left {
+  animation: slideInLeft 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.animate-scale-in {
+  animation: scaleIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.animate-count-up {
+  animation: fadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Délais échelonnés des enfants */
+.stagger-1 { animation-delay: 0.05s; }
+.stagger-2 { animation-delay: 0.10s; }
+.stagger-3 { animation-delay: 0.15s; }
+.stagger-4 { animation-delay: 0.20s; }
+.stagger-5 { animation-delay: 0.25s; }
+.stagger-6 { animation-delay: 0.30s; }
+
+/* Squelettes de chargement */
+.skeleton {
+  background: linear-gradient(90deg, #e2e8f0 25%, #f1f5f9 50%, #e2e8f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+  border-radius: 8px;
+}
+.skeleton-dark {
+  background: linear-gradient(90deg, #1e2d4a 25%, #243552 50%, #1e2d4a 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+  border-radius: 8px;
+}
+
+/* Élévation des cartes au survol */
+.hover-lift {
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px -8px rgba(8, 119, 190, 0.18);
+  border-color: rgba(8, 119, 190, 0.35);
+}
+@media (prefers-reduced-motion: reduce) {
+  .hover-lift { transition: box-shadow 0.2s ease, border-color 0.2s ease; }
+  .hover-lift:hover { transform: none; }
+}
+
+/* Panneau « Zones couvertes » : schéma réseau interactif (non géographique) */
+.onead-net__link {
+  stroke: var(--color-onead-secondary);
+  stroke-width: 2;
+  opacity: 0.16;
+  stroke-linecap: round;
+  stroke-dasharray: 3 7;
+  animation: onead-net-flow 1.8s linear infinite;
+  transition: opacity 0.25s ease, stroke 0.25s ease, stroke-width 0.25s ease;
+}
+.onead-net__link.is-active { opacity: 0.85; stroke: var(--color-onead-secondary); stroke-width: 3; }
+.onead-net__node {
+  fill: #ffffff;
+  stroke: var(--color-onead-secondary);
+  stroke-width: 2;
+  cursor: pointer;
+  transition: fill 0.2s ease, stroke 0.2s ease;
+}
+.onead-net__node.is-active { fill: var(--color-onead-secondary); stroke: var(--color-onead-primary); }
+.onead-net__hub { fill: var(--color-onead-secondary); }
+@keyframes onead-net-flow { to { stroke-dashoffset: -20; } }
+@media (prefers-reduced-motion: reduce) {
+  .onead-net__link { animation: none; opacity: 0.22; }
+}
+
+/* Icône de carte : petit rebond « en avant » au survol de la carte parente */
+.card-pop { transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1); }
+.hover-lift:hover .card-pop { transform: translateY(-1px) scale(1.04); }
+@media (prefers-reduced-motion: reduce) {
+  .card-pop { transition: none; }
+  .hover-lift:hover .card-pop { transform: none; }
+}
+
+/* Administration : animations */
+@keyframes admin-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes admin-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes admin-pop { from { opacity: 0; transform: scale(0.94); } to { opacity: 1; transform: scale(1); } }
+@keyframes admin-slide-in { from { transform: translateX(-100%); } to { transform: translateX(0); } }
+@keyframes aqua-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@keyframes admin-shake { 10%, 90% { transform: translateX(-1px); } 30%, 70% { transform: translateX(2px); } 50% { transform: translateX(-3px); } }
+@keyframes admin-aura { 0%, 100% { opacity: 0.6; transform: scale(1); } 50% { opacity: 0.9; transform: scale(1.08); } }
+@keyframes admin-key-float { 0%, 100% { transform: rotate(-8deg) translateY(0); } 50% { transform: rotate(-8deg) translateY(-14px); } }
+@keyframes admin-toast-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+
+.admin-rise { animation: admin-rise 0.4s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.admin-fade { animation: admin-fade 0.2s ease-out both; }
+.admin-pop { animation: admin-pop 0.26s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.admin-slide-in { animation: admin-slide-in 0.28s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.admin-shake { animation: admin-shake 0.4s ease-in-out both; }
+.admin-aura { animation: admin-aura 6s ease-in-out infinite; }
+.admin-key-watermark { animation: admin-key-float 9s ease-in-out infinite; }
+.admin-toast { animation: admin-toast-in 0.28s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.admin-row { animation: admin-fade 0.3s ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .admin-rise, .admin-fade, .admin-pop, .admin-slide-in, .admin-shake, .admin-aura,
+  .admin-key-watermark, .admin-toast, .admin-row { animation: none !important; }
+}
+
+:root {
+  color-scheme: light;
+}
+
+/* Barres de défilement */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+/* Keyframes */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* Dégradés */
+.gradient-hero {
+  background: linear-gradient(135deg, var(--color-onead-primary) 0%, var(--color-onead-primary-dark) 50%, var(--color-onead-dark) 100%);
+}
+.gradient-primary {
+  background: linear-gradient(135deg, var(--color-onead-primary) 0%, var(--color-onead-secondary) 100%);
+}
+.gradient-dark {
+  background: linear-gradient(180deg, #0a1628 0%, #0f1f38 100%);
+}
+
+/* Chiffres tabulaires (indicateurs) */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Bandeau d'alertes défilant */
+.onead-ticker {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: linear-gradient(90deg, var(--color-onead-primary) 0%, var(--color-onead-secondary) 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 6px 22px -10px rgba(8, 119, 190, 0.7);
+}
+/* Voile sombre léger : texte blanc lisible (AA) sur la partie cyan claire */
+.onead-ticker::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(1, 22, 45, 0.22);
+  pointer-events: none;
+}
+.onead-ticker__inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: stretch;
+}
+.onead-ticker__viewport {
+  position: relative;
+  flex: 1;
+  min-width: 0; /* évite le débordement sur petits écrans (360px) */
+  overflow: hidden;
+}
+.onead-ticker__track {
+  display: inline-flex;
+  align-items: center;
+  gap: 2.5rem;
+  padding: 0.55rem 1.25rem;
+  white-space: nowrap;
+  will-change: transform;
+  /* Layout LTR forcé quelle que soit la langue, pour que translateX(-50%) reste correct. */
+  direction: ltr;
+  animation: oneadTicker 40s linear infinite;
+}
+.onead-ticker:hover .onead-ticker__track,
+.onead-ticker:focus-within .onead-ticker__track {
+  animation-play-state: paused;
+}
+.onead-ticker__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  text-shadow: 0 1px 2px rgba(0, 20, 45, 0.4);
+}
+.onead-ticker__item:hover,
+.onead-ticker__item:focus-visible {
+  text-decoration: underline;
+  outline: none;
+}
+.onead-ticker__chip {
+  flex: none;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.14rem 0.46rem;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--color-onead-primary);
+  text-shadow: none;
+}
+/* Couleur du chip selon la gravité (texte sur fond blanc, contraste AA) */
+.onead-ticker__chip--info { color: #0a8a3a; }          /* vert — actualité / info */
+.onead-ticker__chip--perturbation { color: #b45309; }  /* ambre — perturbation (warning) */
+.onead-ticker__chip--coupure { color: #ea580c; }       /* orange — coupure */
+.onead-ticker__chip--urgence { color: #c8102e; }       /* rouge — urgence / alerte */
+.onead-ticker__chip--alerte { color: #c8102e; }        /* équivalent à urgence */
+.onead-ticker__dot {
+  opacity: 0.5;
+}
+@keyframes oneadTicker {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+/* RTL : chaque annonce est lue en RTL ; le sens de défilement reste identique
+   (une animation inversée sort du cadre sur certains mobiles). */
+[dir="rtl"] .onead-ticker__item {
+  direction: rtl;
+}
+/* Mouvement réduit : bandeau statique, défilement manuel possible */
+@media (prefers-reduced-motion: reduce) {
+  .onead-ticker__track {
+    animation: none;
+    transform: none;
+  }
+  .onead-ticker__viewport {
+    overflow-x: auto;
+  }
+}
+
+/* Typographie arabe : plus d'interligne et jamais de letter-spacing (il casse les ligatures).
+   :lang(ar) s'applique aussi aux sections forcées en ltr (src/i18n/dir.ts). */
+:lang(ar) {
+  letter-spacing: normal;
+}
+:lang(ar) p,
+:lang(ar) li,
+:lang(ar) span,
+:lang(ar) a,
+:lang(ar) label,
+:lang(ar) dd, :lang(ar) dt,
+:lang(ar) td, :lang(ar) th,
+:lang(ar) blockquote,
+:lang(ar) figcaption {
+  line-height: 1.95;
+  word-spacing: 0.05em;
+}
+:lang(ar) h1, :lang(ar) h2, :lang(ar) h3,
+:lang(ar) h4, :lang(ar) h5 {
+  line-height: 1.6;
+}
+
+/* Éditeur riche (TipTap) et rendu .rich ; propriétés logiques pour le RTL. */
+.rich-wrap { border: 1px solid #e5e7eb; border-radius: 0.75rem; background: #fff; overflow: hidden; }
+.rich-toolbar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.125rem;
+  padding: 0.375rem; border-bottom: 1px solid #eef2f7; background: #f9fafb;
+}
+.rich-sep { width: 1px; height: 1.25rem; background: #e5e7eb; margin: 0 0.25rem; }
+.rich-area { padding: 0.75rem 0.875rem; min-height: 7rem; font-size: 0.875rem; line-height: 1.6; color: #374151; outline: none; }
+.rich-area:focus, .rich-area:focus-visible { outline: none; box-shadow: none; }
+
+/* Styles de contenu partagés entre l'éditeur (.rich-area) et la vitrine (.rich) */
+.rich-area :where(h2), .rich :where(h2) { font-size: 1.15rem; font-weight: 800; color: var(--color-onead-primary-dark); margin: 0.6em 0 0.3em; }
+.rich-area :where(h3), .rich :where(h3) { font-size: 1rem; font-weight: 700; color: var(--color-onead-primary-dark); margin: 0.5em 0 0.25em; }
+.rich-area :where(p), .rich :where(p) { margin: 0.45em 0; }
+.rich-area :where(ul), .rich :where(ul) { list-style: disc; padding-inline-start: 1.4em; margin: 0.45em 0; }
+.rich-area :where(ol), .rich :where(ol) { list-style: decimal; padding-inline-start: 1.4em; margin: 0.45em 0; }
+.rich-area :where(li), .rich :where(li) { margin: 0.2em 0; }
+.rich-area :where(li)::marker, .rich :where(li)::marker { color: var(--color-onead-primary-dark); }
+.rich-area :where(a), .rich :where(a) { color: var(--color-onead-primary); text-decoration: underline; }
+.rich-area :where(strong), .rich :where(strong) { font-weight: 700; }
+.rich-area :where(u), .rich :where(u) { text-decoration: underline; }
+.rich-area :where(img), .rich :where(img) { max-width: 100%; height: auto; border-radius: 0.75rem; margin: 1rem 0; display: block; }
+.rich-area :where(blockquote), .rich :where(blockquote) {
+  border-inline-start: 3px solid #9cc4e4; padding-inline-start: 0.9em; color: #6b7280; font-style: italic; margin: 0.5em 0;
+}
+.rich :where(p):first-child, .rich :where(h2):first-child, .rich :where(h3):first-child { margin-top: 0; }
+.rich :where(p):last-child { margin-bottom: 0; }

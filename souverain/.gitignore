@@ -1,0 +1,11 @@
+# Données & secrets runtime — jamais versionnés
+.env
+volumes/db/data/
+volumes/storage/*
+!volumes/storage/.gitkeep
+# Caddyfile généré par install.sh (dépend du domaine)
+volumes/caddy/Caddyfile
+# Source cloud pour migrate-from-cloud.sh (secrets) — à supprimer après migration
+.env.migration
+# Modèle de configuration versionné (aucun secret : placeholders)
+!.env.example

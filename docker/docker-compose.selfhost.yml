@@ -1,0 +1,29 @@
+# Variante : application seule, rattachée au réseau d'une stack Supabase auto-hébergée
+# déjà démarrée. Le déploiement de référence est souverain/install.sh.
+
+services:
+  onead-app:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      args:
+        NEXT_PUBLIC_SUPABASE_URL: ${NEXT_PUBLIC_SUPABASE_URL}
+        NEXT_PUBLIC_SUPABASE_ANON_KEY: ${NEXT_PUBLIC_SUPABASE_ANON_KEY}
+    image: onead-portail:latest
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      SUPABASE_SERVICE_ROLE_KEY: ${SUPABASE_SERVICE_ROLE_KEY}
+      DEEPL_API_KEY: ${DEEPL_API_KEY}
+      ADMIN_PATH: ${ADMIN_PATH}
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+    networks:
+      - supabase
+
+# Réseau créé par la stack Supabase officielle (défaut : supabase_default). Ajuster si besoin.
+networks:
+  supabase:
+    external: true
+    name: supabase_default

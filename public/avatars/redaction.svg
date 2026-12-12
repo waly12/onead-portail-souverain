@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Avatar Rédaction">
+  <defs><clipPath id="c"><circle cx="100" cy="100" r="100"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="200" height="200" fill="#e4f5f2"/>
+    <path d="M38 200 Q38 150 100 150 Q162 150 162 200 Z" fill="#0f766e"/>
+    <path d="M85 151 L100 168 L115 151 Z" fill="#0b5750"/>
+    <rect x="88" y="118" width="24" height="30" rx="10" fill="#7a4f30"/>
+    <ellipse cx="62" cy="98" rx="7" ry="10" fill="#7a4f30"/>
+    <ellipse cx="138" cy="98" rx="7" ry="10" fill="#7a4f30"/>
+    <ellipse cx="100" cy="92" rx="40" ry="45" fill="#89592f"/>
+    <path d="M60 94 Q57 47 100 47 Q143 47 140 94 Q139 74 127 66 Q114 58 100 58 Q86 58 73 66 Q61 74 60 94 Z" fill="#231b12"/>
+    <path d="M78 84 Q86 80 94 84" stroke="#2a1d12" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M106 84 Q114 80 122 84" stroke="#2a1d12" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="86" cy="92" rx="4" ry="4.5" fill="#1e1710"/>
+    <ellipse cx="114" cy="92" rx="4" ry="4.5" fill="#1e1710"/>
+    <path d="M100 96 L97 106 Q100 109 103 106" stroke="#5c3620" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M88 116 Q100 125 112 116" stroke="#4a2c19" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

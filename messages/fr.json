@@ -1,0 +1,802 @@
+{
+  "Footer": {
+    "visitors": "{count} visiteurs",
+    "about": "Office National de l'Eau et de l'Assainissement de Djibouti. EPIC créé par la loi n°145/AN/06. Notre mission : la production, la distribution d'eau potable et l'assainissement pour tous les citoyens.",
+    "dg": "DG : {nom}",
+    "quickLinks": "Liens rapides",
+    "services": "Services",
+    "contact": "Contact",
+    "followUs": "Suivez-nous",
+    "rights": "Tous droits réservés.",
+    "tutelle": "Tutelle : {tutelle}",
+    "copyright": "ONEAD — République de Djibouti.",
+    "links": {
+      "about": "À propos",
+      "services": "Services",
+      "projects": "Projets",
+      "news": "Actualités",
+      "contact": "Contact"
+    },
+    "address": "Boulevard de la République, BP 1914 — Djibouti"
+  },
+  "Common": {
+    "clientArea": "Espace Client",
+    "contactUs": "Nous contacter",
+    "readMore": "Lire la suite",
+    "details": "Détails",
+    "viewAllNews": "Voir toutes les actualités",
+    "currency": "DJF"
+  },
+  "Hero": {
+    "badge": "Office National de l'Eau et de l'Assainissement",
+    "titleLine1": "L'eau, notre mission.",
+    "titleAccent": "Votre avenir,",
+    "titleLine2": "notre engagement.",
+    "subtitle": "Nous assurons la production, la distribution d'eau potable et l'assainissement pour tout à Djibouti. Accédez à vos services en ligne.",
+    "clientArea": "Espace Client"
+  },
+  "QuickActions": {
+    "heading": "Je souhaite...",
+    "subscribe": "Ouvrir un abonnement",
+    "reportLeak": "Signaler une fuite",
+    "trackRequest": "Suivre une demande"
+  },
+  "Chiffres": {
+    "title": "L'ONEAD en chiffres",
+    "subtitle": "L'infrastructure nationale au service de chaque citoyen djiboutien.",
+    "stationsPompage": "Stations de pompage",
+    "reservoirs": "Réservoirs de stockage",
+    "reseauEau": "Réseau eau potable",
+    "productionCapitale": "Production capitale",
+    "dessalement": "Dessalement Doraleh",
+    "abonnes": "Abonnés actifs"
+  },
+  "APropos": {
+    "badge": "À propos de l'ONEAD",
+    "title": "Au service de l'eau en République de Djibouti",
+    "p1": "L'Office National de l'Eau et de l'Assainissement de Djibouti est un Établissement Public à caractère Industriel et Commercial (EPIC), créé par la loi n°145/AN/06 en 2006, issu de la fusion de l'ONED et de l'ONAS.",
+    "p2": "Notre mission : produire, distribuer l'eau potable et assurer l'assainissement pour l'ensemble des citoyens, sur tout le territoire national.",
+    "facts": {
+      "creation": "Création (EPIC)",
+      "regions": "Régions couvertes",
+      "reseau": "Réseau eau potable",
+      "plan": "Plan de transformation"
+    }
+  },
+  "Services": {
+    "title": "Nos services",
+    "subtitle": "Des services modernes et accessibles pour tous les djiboutiens."
+  },
+  "BonsGestes": {
+    "title": "Les bons gestes",
+    "subtitle": "Adoptez les éco-gestes pour préserver cette ressource précieuse et réduire votre facture.",
+    "economie": "Économie :"
+  },
+  "Actualites": {
+    "title": "Actualités & Alertes",
+    "subtitle": "Restez informés des dernières nouvelles de l'ONEAD."
+  },
+  "Contact": {
+    "title": "Nous contacter",
+    "subtitle": "Nos équipes et nos agences sont à votre service sur tout le territoire national.",
+    "phone": "Téléphone",
+    "email": "E-mail",
+    "siege": "Siège",
+    "cta": "Accéder à mon Espace Client"
+  },
+  "CTA": {
+    "title": "Accédez à votre espace client",
+    "subtitle": "Votre compte abonné est accessible depuis l'espace client ONEAD.",
+    "clientArea": "Espace Client",
+    "contactUs": "Nous contacter"
+  },
+  "News": {
+    "heroTitle": "Actualités & Alertes",
+    "heroSubtitle": "Restez informés des travaux, coupures programmées, et actualités de l'ONEAD.",
+    "tabs": {
+      "news": "Actualités Générales",
+      "infoReseau": "Info-Réseau & Travaux"
+    },
+    "meteo": {
+      "title": "Météo de la Ressource : Niveau Alerte Modérée",
+      "text": "En raison du climat aride et du niveau des nappes phréatiques, nous appelons à l'utilisation responsable de l'eau. Consultez nos éco-gestes sur la page d'accueil.",
+      "planActif": "Plan d'Économie Actif"
+    },
+    "searchLabel": "Rechercher une actualité",
+    "searchPlaceholder": "Rechercher une actualité…",
+    "filters": {
+      "all": "Toutes",
+      "projet": "Projet",
+      "maintenance": "Maintenance",
+      "coupure": "Coupure",
+      "qualite": "Qualité",
+      "institutionnel": "Institutionnel"
+    },
+    "zonesAll": "Toutes les zones",
+    "zoneFilterLabel": "Filtrer par zone",
+    "empty": {
+      "title": "Aucune actualité ne correspond",
+      "hint": "Essayez d'autres mots-clés ou réinitialisez les filtres.",
+      "noneTitle": "Aucune actualité pour le moment",
+      "noneHint": "Les actualités publiées par l'ONEAD apparaîtront ici."
+    },
+    "count": "{count, plural, one {# actualité} other {# actualités}} · page {page} / {total}",
+    "typeLabels": {
+      "maintenance": "Maintenance",
+      "coupure": "Coupure",
+      "projet": "Projet",
+      "qualite": "Qualité",
+      "institutionnel": "Institutionnel",
+      "default": "Actualité"
+    },
+    "infoReseau": {
+      "searchTitle": "Y a-t-il des travaux dans ma rue ?",
+      "searchHint": "Saisissez votre quartier ou ville pour vérifier si des coupures d'eau ou des travaux de maintenance sont planifiés dans votre zone.",
+      "searchPlaceholder": "Ex: Balbala, Djibouti-ville, Arta...",
+      "searchBtn": "Rechercher",
+      "statusLabel": "Statut de la zone :",
+      "noIncident": "Aucun incident ou travaux signalés dans cette zone.",
+      "dateLabel": "Date :",
+      "currentWorks": "Travaux & Perturbations en cours",
+      "startDate": "Date de début :",
+      "networkStatusTitle": "État global du réseau",
+      "unplannedTitle": "Une coupure imprévue ?",
+      "unplannedText": "Si vous constatez une interruption d'eau qui n'est pas répertoriée ci-dessus, veuillez la signaler immédiatement via votre Espace Client ou contacter notre service d'urgence.",
+      "emergency": "Urgence ONEAD : {telephone}"
+    }
+  },
+  "ActuDetail": {
+    "allNews": "Toutes les actualités",
+    "backToNews": "Retour aux actualités",
+    "clientArea": "Espace Client",
+    "typeLabels": {
+      "actualite": "Actualité",
+      "visite": "Visite",
+      "inauguration": "Inauguration",
+      "forum": "Forum",
+      "maintenance": "Maintenance",
+      "coupure": "Coupure",
+      "projet": "Projet",
+      "qualite": "Qualité",
+      "institutionnel": "Institutionnel",
+      "alerte": "Alerte",
+      "evenement": "Événement",
+      "communique": "Communiqué",
+      "recrutement": "Recrutement",
+      "appel-offres": "Appel d'offres",
+      "default": "Actualité"
+    }
+  },
+  "AboutPage": {
+    "heroTitle": "À propos de l'ONEAD",
+    "heroSubtitle": "{nom} — Au service des citoyens djiboutiens depuis 2006.",
+    "historyTitle": "Notre histoire",
+    "p1": "L''<b>{nom} ({sigle})</b> est un <b>{statut}</b> créé par la <b>{creation}</b>.",
+    "p2": "L'ONEAD assure la gestion intégrée du cycle de l'eau : production, traitement, distribution d'eau potable, collecte et traitement des eaux usées sur tout le territoire national.",
+    "p3": "L'ONEAD est placé sous la tutelle du <b>{tutelle}</b>.",
+    "p4": "Sous la direction de <b>{directeur}</b>, {titre}, l'office pilote le plan stratégique <b>{plan}</b> pour moderniser l'ensemble du secteur de l'eau à Djibouti.",
+    "cards": {
+      "siege": "Siège social",
+      "statut": "Statut juridique",
+      "direction": "Direction Générale",
+      "tutelle": "Tutelle",
+      "app": "App Mobile"
+    },
+    "dgMessageTitle": "Le Mot du Directeur Général",
+    "structureTitle": "Structure organisationnelle",
+    "missionsTitle": "Nos missions principales",
+    "missions": {
+      "production": {
+        "title": "Production d'eau potable",
+        "desc": "Exploitation de 11 stations de pompage, 3 châteaux d'eau et de l'usine de dessalement de Doraleh (45 000 m³/jour)."
+      },
+      "distribution": {
+        "title": "Distribution réseau",
+        "desc": "Gestion de plus de 600 km de réseau de distribution pour acheminer l'eau potable dans les 7 régions du pays."
+      },
+      "qualite": {
+        "title": "Qualité & Conformité OMS",
+        "desc": "Analyses bactériologiques et physicochimiques régulières. Conformité aux normes internationales de l'OMS."
+      },
+      "clientele": {
+        "title": "Gestion clientèle",
+        "desc": "Service commercial, facturation, recouvrement et gestion des contrats pour environ 57 083 abonnés."
+      },
+      "assainissement": {
+        "title": "Assainissement",
+        "desc": "Collecte et traitement des eaux usées via les stations d'épuration de Douda (80 000 éq.-hab.) et Balbala."
+      },
+      "modernisation": {
+        "title": "Modernisation (ONEAD 2035)",
+        "desc": "Transformation stratégique avec Veolia/Seureca : digitalisation, réduction des pertes, renforcement des capacités."
+      }
+    },
+    "partnersTitle": "Nos partenaires",
+    "valuesTitle": "Vision 2040",
+    "values": {
+      "servicePublic": {
+        "title": "Service public",
+        "desc": "L'eau est un droit fondamental pour chaque citoyen djiboutien."
+      },
+      "transparence": {
+        "title": "Transparence",
+        "desc": "Facturation claire, données accessibles, relation de confiance."
+      },
+      "durabilite": {
+        "title": "Durabilité",
+        "desc": "Dessalement, réutilisation des eaux, protection de l'environnement."
+      },
+      "innovation": {
+        "title": "Innovation",
+        "desc": "ONEAD Mobile, digitalisation, contrat AEX avec Veolia."
+      }
+    }
+  },
+  "ServicesPage": {
+    "heroTitle": "Nos services",
+    "heroSubtitle": "Des services modernes et accessibles pour tous les citoyens et entreprises de Djibouti.",
+    "items": {
+      "eau": {
+        "title": "Eau potable",
+        "desc": "Production, traitement et distribution d'eau potable conforme aux normes OMS. 11 stations de pompage, 32 réservoirs, 1 140 km de réseau."
+      },
+      "assainissement": {
+        "title": "Assainissement liquide",
+        "desc": "Collecte, transport et traitement des eaux usées. Réseau de collecteurs, stations de pompage et stations d'épuration."
+      },
+      "branchements": {
+        "title": "Nouveaux branchements",
+        "desc": "Raccordement au réseau d'eau potable et au réseau d'assainissement. Étude technique, devis, réalisation et mise en service."
+      },
+      "controle": {
+        "title": "Contrôle qualité",
+        "desc": "Analyses bactériologiques et physicochimiques régulières. Laboratoire agréé, conformité aux normes nationales et internationales."
+      },
+      "facturation": {
+        "title": "Facturation",
+        "desc": "Relevé des compteurs, facturation mensuelle et règlement en agence. Votre compte est accessible depuis l'espace client ONEAD."
+      },
+      "maintenance": {
+        "title": "Maintenance & Interventions",
+        "desc": "Réparation de fuites, remplacement de compteurs, maintenance préventive et corrective sur tout le territoire."
+      },
+      "client": {
+        "title": "Service client",
+        "desc": "Assistance téléphonique, formulaire de contact en ligne et 7 agences régionales à votre service."
+      }
+    },
+    "ctaTitle": "Besoin d'un service ?",
+    "ctaSubtitle": "Connectez-vous à votre espace client ou contactez-nous pour toute demande."
+  },
+  "ProjectsPage": {
+    "heroTitle": "Nos projets structurants",
+    "heroSubtitle": "Des investissements majeurs pour sécuriser l'avenir hydrique de Djibouti et moderniser les infrastructures nationales.",
+    "infra": {
+      "stations": "Stations de pompage",
+      "reservoirs": "Réservoirs",
+      "production": "Production capitale",
+      "dessalement": "Dessalement Doraleh"
+    },
+    "listTitle": "Projets en cours & réalisés",
+    "projetPhare": "Projet Phare",
+    "partnersTitle": "Partenaires & bailleurs de fonds",
+    "partnersSubtitle": "Les projets de l'ONEAD sont réalisés grâce au soutien de partenaires internationaux."
+  },
+  "ContactPage": {
+    "heroTitle": "Contactez-nous",
+    "heroSubtitle": "Notre équipe est à votre disposition pour répondre à toutes vos questions.",
+    "formTitle": "Envoyez-nous un message",
+    "fields": {
+      "name": "Nom complet",
+      "namePlaceholder": "Ahmed Ali",
+      "phone": "Téléphone",
+      "phonePlaceholder": "77 XX XX XX",
+      "email": "Email",
+      "emailPlaceholder": "ahmed@example.dj",
+      "subject": "Sujet",
+      "message": "Message",
+      "messagePlaceholder": "Décrivez votre demande..."
+    },
+    "subjects": {
+      "info": "Demande d'information",
+      "branchement": "Nouveau branchement",
+      "reclamation": "Réclamation",
+      "qualite": "Qualité de l'eau",
+      "partenariat": "Partenariat",
+      "autre": "Autre"
+    },
+    "send": "Envoyer",
+    "sent": "✓ Message envoyé !",
+    "sending": "Envoi…",
+    "sentText": "Merci, votre message a bien été transmis à nos services.",
+    "sendError": "L'envoi a échoué. Merci de réessayer ou de nous contacter par téléphone.",
+    "sendLimit": "Trop de messages envoyés. Merci de réessayer plus tard.",
+    "infoTitle": "Informations",
+    "cards": {
+      "address": "Adresse",
+      "phone": "Téléphone",
+      "communication": "Service Communication",
+      "email": "Email",
+      "web": "Web & App",
+      "hours": "Horaires"
+    },
+    "hoursWeek": "Dim — Jeu : 7h30 — 14h30",
+    "hoursWeekend": "Ven — Sam : Fermé",
+    "mobileStore": "ONEAD Mobile (Play Store / App Store)",
+    "agenciesTitle": "Nos agences régionales",
+    "mapHint": "Cliquez sur une agence pour la localiser sur la carte.",
+    "mapOpen": "Agrandir la carte",
+    "mapLabel": "Carte de localisation : {agence}"
+  },
+  "Pagination": {
+    "label": "Pagination",
+    "prev": "Précédent",
+    "next": "Suivant",
+    "prevAria": "Page précédente",
+    "nextAria": "Page suivante",
+    "pageAria": "Page {page}"
+  },
+  "AlertTicker": {
+    "label": "Alertes",
+    "regionLabel": "Alertes et informations ONEAD",
+    "alerte": "Alerte",
+    "info": "Info",
+    "perturbation": "Perturbation",
+    "coupure": "Coupure"
+  },
+  "Nav": {
+    "groups": {
+      "home": "Accueil",
+      "onead": "L'ONEAD",
+      "services": "Services",
+      "inforeseau": "Info-Réseau",
+      "aide": "Aide"
+    },
+    "items": {
+      "apropos": {
+        "label": "À propos",
+        "desc": "Notre histoire, nos missions, notre gouvernance"
+      },
+      "projets": {
+        "label": "Nos projets",
+        "desc": "Les chantiers structurants de l'ONEAD"
+      },
+      "plan2035": {
+        "label": "Plan 2035",
+        "desc": "La stratégie de transformation à l'horizon 2035"
+      },
+      "partenaires": {
+        "label": "Nos partenaires",
+        "desc": "Bailleurs de fonds et appuis techniques"
+      },
+      "services": {
+        "label": "Nos services",
+        "desc": "Eau potable, assainissement, raccordements"
+      },
+      "qualite": {
+        "label": "Qualité de l'eau",
+        "desc": "Analyses, conformité OMS et bulletins"
+      },
+      "branchements": {
+        "label": "Nouveaux branchements",
+        "desc": "Demander un raccordement au réseau"
+      },
+      "coupures": {
+        "label": "Coupures & interventions",
+        "desc": "État du réseau et travaux en cours"
+      },
+      "actualites": {
+        "label": "Actualités & alertes",
+        "desc": "Les dernières informations de l'ONEAD"
+      },
+      "faq": {
+        "label": "Foire aux questions",
+        "desc": "Les réponses aux questions fréquentes"
+      },
+      "contact": {
+        "label": "Nous contacter",
+        "desc": "Téléphone, e-mail et agences régionales"
+      },
+      "fuite": {
+        "label": "Signaler une fuite",
+        "desc": "Alerter nos équipes techniques"
+      },
+      "gouvernance": {
+        "label": "Gouvernance",
+        "desc": "Statut, tutelle et organisation"
+      },
+      "marches": {
+        "label": "Marchés publics",
+        "desc": "Appels d'offres et procédures"
+      },
+      "publications": {
+        "label": "Publications",
+        "desc": "Rapports, bulletins et documents"
+      },
+      "medias": {
+        "label": "Médiathèque",
+        "desc": "Photos, galeries et supports visuels"
+      },
+      "identite": {
+        "label": "Identité visuelle",
+        "desc": "Logos officiels, couleurs et charte graphique"
+      }
+    },
+    "clientArea": "Espace Client",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "logoAria": "ONEAD — retour à l'accueil",
+    "orgFull": "Office National de l'Eau et de l'Assainissement de Djibouti",
+    "institutionnel": "Institutionnel"
+  },
+  "KitMedia": {
+    "cardTitle": "Identité visuelle & kit média",
+    "cardDesc": "Logos officiels, palette de couleurs et charte à télécharger.",
+    "cardCta": "Accéder au kit média",
+    "heroBadge": "Identité visuelle",
+    "heroTitle": "Kit média & charte graphique",
+    "heroSubtitle": "Logos officiels, palette, typographie et règles d'usage de la marque ONEAD.",
+    "print": "Version imprimable (PDF)",
+    "logosTitle": "Logos officiels",
+    "logosHint": "Formats PNG haute résolution. Respectez les proportions et la zone de protection du logo.",
+    "download": "Télécharger",
+    "horizontal": "Logo horizontal",
+    "vertical": "Logo vertical",
+    "icon": "Icône seule",
+    "color": "Couleur",
+    "white": "Monochrome blanc",
+    "black": "Monochrome noir",
+    "colorsTitle": "Palette de couleurs",
+    "colorsHint": "Codes hexadécimaux officiels. Le vert ne s'emploie pas en texte sur fond blanc.",
+    "roleBlue": "Bleu primaire — eau",
+    "roleBlueDark": "Bleu profond — survols",
+    "roleAzur": "Azur — accents",
+    "roleGreen": "Vert — assainissement",
+    "roleGreenDark": "Vert profond — texte",
+    "roleNavy": "Marine — fonds sombres",
+    "typoTitle": "Typographie",
+    "typoBody": "La police officielle est Inter (graisses 100 à 900).",
+    "usageTitle": "Règles d'usage",
+    "usage1": "Conserver les proportions du logo — ne jamais l'étirer ni le déformer.",
+    "usage2": "Préserver une zone de protection dégagée autour du logo.",
+    "usage3": "Sur fond sombre, utiliser la version monochrome blanche.",
+    "usage4": "Ne pas recolorer le logo en dehors de la palette officielle.",
+    "note": "Pour toute demande spécifique (formats vectoriels, supports presse), contactez la Direction de la Communication de l'ONEAD."
+  },
+  "InfoReseau": {
+    "heroTitle": "Info-Réseau — Coupures & interventions",
+    "heroSubtitle": "Suivez en temps réel l'état du réseau d'eau, les coupures programmées et les interventions en cours sur tout le territoire.",
+    "badge": "État du réseau",
+    "networkTitle": "État du réseau par zone",
+    "networkSubtitle": "Situation de la desserte dans les zones couvertes par l'ONEAD.",
+    "statuts": {
+      "normal": "Normal",
+      "travaux": "Travaux en cours",
+      "coupure": "Coupure programmée"
+    },
+    "interventionsTitle": "Coupures & interventions",
+    "interventionsSubtitle": "Interventions en cours et à venir sur le réseau.",
+    "fields": {
+      "zone": "Zone",
+      "cause": "Cause",
+      "start": "Début",
+      "end": "Rétablissement estimé",
+      "date": "Date"
+    },
+    "none": "Aucune intervention signalée",
+    "noneZone": "Aucune coupure ni travaux dans cette zone.",
+    "updated": "Mise à jour",
+    "emergencyTitle": "Une coupure imprévue ?",
+    "emergencyText": "Si vous constatez une interruption d'eau non répertoriée ci-dessus, signalez-la immédiatement.",
+    "emergencyCta": "Urgence ONEAD : {telephone}"
+  },
+  "Faq": {
+    "heroTitle": "Foire aux questions",
+    "heroSubtitle": "Les réponses aux questions les plus fréquentes sur nos services, la facturation et la qualité de l'eau.",
+    "badge": "Aide",
+    "items": [
+      {
+        "q": "Comment demander un nouveau branchement au réseau d'eau ?",
+        "a": "Rendez-vous dans l'une de nos agences régionales muni d'une pièce d'identité et d'un justificatif de propriété ou de location. Une étude technique est réalisée, puis un devis vous est remis avant la réalisation du raccordement."
+      },
+      {
+        "q": "Comment payer ma facture d'eau ?",
+        "a": "Vous pouvez régler votre facture dans l'une de nos agences. Votre compte abonné est également accessible depuis l'espace client ONEAD."
+      },
+      {
+        "q": "Que faire en cas de coupure d'eau ?",
+        "a": "Consultez d'abord la page Info-Réseau : les coupures programmées et interventions y sont annoncées par zone. S'il s'agit d'une coupure imprévue, contactez le service d'urgence au 21 35 31 07."
+      },
+      {
+        "q": "L'eau du robinet est-elle potable ?",
+        "a": "Oui. L'ONEAD réalise chaque mois des analyses bactériologiques et physico-chimiques conformes aux recommandations de l'OMS. Les résultats sont publiés dans le bulletin Qualité de l'eau, téléchargeable sur le site."
+      },
+      {
+        "q": "Comment signaler une fuite sur le réseau ?",
+        "a": "Signalez toute fuite visible sur la voie publique via l'Espace Client ou par téléphone. Une intervention est planifiée dans les meilleurs délais pour limiter les pertes d'eau."
+      },
+      {
+        "q": "Comment est calculée ma facture ?",
+        "a": "La facture dépend de votre consommation (relevée au compteur) et de la tranche de consommation applicable, à laquelle s'ajoute la redevance d'assainissement."
+      }
+    ],
+    "stillHelp": "Vous n'avez pas trouvé votre réponse ?",
+    "contactCta": "Nous contacter"
+  },
+  "Gouvernance": {
+    "badge": "Cadre institutionnel",
+    "heroTitle": "Gouvernance",
+    "heroSubtitle": "Statut, cadre légal et organisation de l'ONEAD, établissement public au service de tous les Djiboutiens.",
+    "legalTitle": "Statut & cadre légal",
+    "labels": {
+      "statut": "Statut",
+      "creation": "Création",
+      "organisation": "Organisation",
+      "tutelle": "Tutelle"
+    },
+    "decret": "Décret n°2007-0129/PR/MAEM",
+    "schemaTitle": "Schéma de gouvernance",
+    "schema": {
+      "ca": {
+        "title": "Conseil d'Administration",
+        "desc": "Oriente la stratégie, approuve le budget et les grandes décisions de l'Office."
+      },
+      "dg": {
+        "title": "Direction Générale",
+        "desc": "Met en œuvre la stratégie et pilote l'ensemble des directions."
+      },
+      "directions": {
+        "title": "Directions & services",
+        "desc": "Assurent l'exploitation technique, commerciale et administrative au quotidien."
+      }
+    },
+    "orgTitle": "Organigramme des directions",
+    "orgSubtitle": "Les directions structurent l'action de l'ONEAD, complétées par des services rattachés à la Direction Générale.",
+    "chart": {
+      "title": "Organigramme complet",
+      "subtitle": "Structure hiérarchique de l'Office, du Conseil d'Administration aux services opérationnels.",
+      "ca": "Conseil d'Administration",
+      "caSub": "Orientation stratégique et budgétaire",
+      "dg": "Directeur Général",
+      "transverseLabel": "Services rattachés à la Direction Générale",
+      "transverse": {
+        "info": "Service Informatique",
+        "juridique": "Service Juridique",
+        "appro": "Service d'Approvisionnement",
+        "comm": "Service Communication"
+      },
+      "dir": {
+        "DETE": {
+          "nom": "Direction de l'Exploitation Technique de l'Eau",
+          "svc": {
+            "prod": "Service Production",
+            "distrib": "Service Distribution",
+            "gen": "Services Généraux"
+          }
+        },
+        "DETA": {
+          "nom": "Direction de l'Exploitation Technique de l'Assainissement",
+          "svc": {
+            "stations": "Exploitation & maintenance des stations",
+            "reseaux": "Exploitation & maintenance des réseaux"
+          }
+        },
+        "DEP": {
+          "nom": "Direction des Études et des Projets",
+          "svc": {
+            "etudes": "Études, contrôle & programmation",
+            "bureau": "Bureau des projets"
+          }
+        },
+        "DC": {
+          "nom": "Direction Commerciale",
+          "svc": {
+            "commercial": "Service Commercial"
+          }
+        },
+        "DRH": {
+          "nom": "Direction des Ressources Humaines",
+          "svc": {
+            "rh": "Service Ressources Humaines"
+          }
+        },
+        "AC": {
+          "nom": "Agence Comptable",
+          "svc": {
+            "budget": "Budget & finances",
+            "compta": "Comptabilité générale",
+            "treso": "Trésorerie clients",
+            "matiere": "Comptabilité matière",
+            "recouvrement": "Service Recouvrement"
+          }
+        }
+      }
+    },
+    "attachedTitle": "Services rattachés à la Direction Générale",
+    "attached": {
+      "info": {
+        "nom": "Service Informatique",
+        "role": "Systèmes d'information, digitalisation et applications métier"
+      },
+      "juridique": {
+        "nom": "Service Juridique",
+        "role": "Affaires juridiques, marchés et contentieux"
+      }
+    },
+    "dgTitle": "Direction Générale"
+  },
+  "MarchesPublics": {
+    "badge": "Transparence & commande publique",
+    "heroTitle": "Marchés publics & Appels d'offres",
+    "heroSubtitle": "L'ONEAD passe ses marchés dans le respect des règles de transparence et de mise en concurrence.",
+    "frameworkTitle": "Cadre & transparence",
+    "frameworkText": "Les marchés de l'ONEAD sont passés conformément à la réglementation nationale sur la commande publique, sous le contrôle de la Commission Nationale des Marchés Publics (CNMP). Publicité des avis, égalité de traitement des candidats et traçabilité des procédures en constituent les principes.",
+    "howTitle": "Comment participer",
+    "steps": {
+      "retrait": {
+        "title": "1. Retrait du dossier",
+        "desc": "Retirez le dossier d'appel d'offres auprès de la Direction des Études et des Projets ou via les portails officiels.",
+        "detail": "Le dossier de consultation (cahier des charges, règlement, annexes) est téléchargeable directement depuis la fiche de chaque avis ci-dessous. Retrait possible en agence à la Direction des Études et des Projets, aux heures d'ouverture. Contact : {email}."
+      },
+      "preparation": {
+        "title": "2. Préparation de l'offre",
+        "desc": "Constituez votre offre technique et financière conformément au règlement de consultation.",
+        "detail": "Préparez une offre strictement conforme au règlement de consultation. Vérifiez la liste des pièces à fournir indiquée sur la fiche de l'avis concerné."
+      },
+      "depot": {
+        "title": "3. Dépôt",
+        "desc": "Déposez votre pli avant la date et l'heure limites indiquées dans l'avis.",
+        "detail": "Déposez votre pli fermé avant la date et l'heure limites précisées sur l'avis, à l'adresse indiquée. Tout pli reçu hors délai est rejeté."
+      }
+    },
+    "listTitle": "Avis d'appel d'offres",
+    "listSubtitle": "Consultations en cours de l'ONEAD. Les avis sont également publiés sur les portails officiels ci-dessous.",
+    "fields": {
+      "object": "Objet",
+      "funding": "Financement",
+      "deadline": "Date limite",
+      "status": "Statut"
+    },
+    "statuts": {
+      "ouvert": "Ouvert",
+      "clos": "Clôturé",
+      "attribue": "Attribué"
+    },
+    "consult": "Consulter",
+    "empty": {
+      "title": "Aucun avis d'appel d'offres en cours",
+      "hint": "Aucune consultation n'est ouverte pour le moment. Les prochains avis seront publiés ici et sur les portails officiels ci-dessous."
+    },
+    "avis": [],
+    "externalTitle": "Ressources officielles",
+    "external": {
+      "national": "Portail national des marchés publics",
+      "onead": "Avis d'appel d'offres — onead.dj",
+      "email": "Contact marchés"
+    },
+    "detail": {
+      "back": "Retour aux avis",
+      "reference": "Référence",
+      "type": "Type de marché",
+      "publishedOn": "Publié le",
+      "dossierTitle": "Dossier de consultation",
+      "download": "Télécharger",
+      "noDossier": "Le dossier sera disponible prochainement sur cette fiche.",
+      "piecesTitle": "Pièces à fournir",
+      "externalLink": "Voir l'avis sur le portail officiel"
+    },
+    "typeLabels": {
+      "travaux": "Travaux",
+      "fournitures": "Fournitures",
+      "services": "Services",
+      "intellectuelles": "Prestations intellectuelles"
+    }
+  },
+  "Media": {
+    "badge": "Médiathèque",
+    "heroTitle": "Médiathèque",
+    "heroSubtitle": "Photos des chantiers, cérémonies, campagnes de sensibilisation et temps forts de l'ONEAD.",
+    "viewerLabel": "Visionneuse d'images",
+    "close": "Fermer",
+    "prev": "Précédent",
+    "next": "Suivant",
+    "wip": "Médiathèque en cours d'enrichissement",
+    "watch": "Regarder sur YouTube",
+    "albumsHeading": "Albums",
+    "allMedia": "Autres médias",
+    "items": "élément(s)",
+    "backToMedia": "Retour à la médiathèque",
+    "empty": {
+      "title": "La médiathèque sera bientôt enrichie",
+      "hint": "Les photos publiées par l'ONEAD apparaîtront ici."
+    }
+  },
+  "Publications": {
+    "badge": "Documentation",
+    "heroTitle": "Publications & Documentation",
+    "heroSubtitle": "Rapports, bulletins et documents de référence de l'ONEAD.",
+    "download": "Télécharger",
+    "example": "Bientôt disponible",
+    "exampleTip": "Document en cours de préparation par l'ONEAD — bientôt disponible au téléchargement.",
+    "themes": {
+      "rapports": {
+        "title": "Rapports & performance",
+        "docs": [
+          {
+            "title": "Rapport d'activité 2025",
+            "desc": "Bilan annuel des activités et résultats de l'Office.",
+            "type": "PDF",
+            "date": "2025"
+          },
+          {
+            "title": "Rapport de performance PROSPERO — 7 KPIs",
+            "desc": "Suivi des indicateurs contractuels (AFD / Union Européenne).",
+            "type": "PDF",
+            "date": "2025"
+          }
+        ]
+      },
+      "qualite": {
+        "title": "Qualité de l'eau",
+        "docs": [
+          {
+            "title": "Bulletin de la qualité de l'eau — Juin 2026",
+            "desc": "Résultats des analyses par zone, conformité OMS.",
+            "type": "PDF",
+            "date": "Juin 2026"
+          }
+        ]
+      },
+      "marches": {
+        "title": "Marchés publics",
+        "docs": [
+          {
+            "title": "Dossier-type d'appel d'offres",
+            "desc": "Modèle de règlement de consultation et pièces administratives.",
+            "type": "PDF",
+            "date": "2026"
+          }
+        ]
+      },
+      "pratiques": {
+        "title": "Démarches & documents pratiques",
+        "docs": [
+          {
+            "title": "Formulaire de branchement neuf",
+            "desc": "Demande de raccordement neuf au réseau d'eau potable.",
+            "type": "PDF",
+            "date": "2026"
+          },
+          {
+            "title": "Contrat de vente d'eau",
+            "desc": "Contrat d'abonnement et de fourniture d'eau potable.",
+            "type": "PDF",
+            "date": "2026"
+          },
+          {
+            "title": "Contrat de dépotage et vidange",
+            "desc": "Dépotage et vidange des eaux usées (assainissement autonome).",
+            "type": "PDF",
+            "date": "2026"
+          }
+        ]
+      }
+    }
+  },
+  "Assistant": {
+    "name": "NEA",
+    "online": "Assistant ONEAD · En ligne",
+    "greeting": "Bonjour, je suis {nom}. Posez votre question.",
+    "placeholder": "Votre question…",
+    "send": "Envoyer",
+    "open": "{nom} — ouvrir l'assistant",
+    "close": "Fermer",
+    "fallback": "Je ne connais pas encore la réponse à cette question. Contactez l'ONEAD par téléphone ou par e-mail.",
+    "choice": "Votre question peut concerner plusieurs sujets. Lequel vous intéresse ?",
+    "related": "Questions liées",
+    "helpful": "Cette réponse vous a-t-elle aidé ?",
+    "yes": "Oui",
+    "no": "Non",
+    "thanks": "Merci pour votre avis."
+  }
+}

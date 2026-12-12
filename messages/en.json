@@ -1,0 +1,802 @@
+{
+  "Footer": {
+    "visitors": "{count} visitors",
+    "about": "National Office for Water and Sanitation of Djibouti. A public establishment (EPIC) created by Law No. 145/AN/06. Our mission: the production and distribution of drinking water and sanitation for all citizens.",
+    "dg": "Director-General: {nom}",
+    "quickLinks": "Quick links",
+    "services": "Services",
+    "contact": "Contact",
+    "followUs": "Follow us",
+    "rights": "All rights reserved.",
+    "tutelle": "Supervision: {tutelle}",
+    "copyright": "ONEAD — Republic of Djibouti.",
+    "links": {
+      "about": "About",
+      "services": "Services",
+      "projects": "Projects",
+      "news": "News",
+      "contact": "Contact"
+    },
+    "address": "Boulevard de la République, PO Box 1914 — Djibouti"
+  },
+  "Common": {
+    "clientArea": "Client Area",
+    "contactUs": "Contact us",
+    "readMore": "Read more",
+    "details": "Details",
+    "viewAllNews": "View all news",
+    "currency": "DJF"
+  },
+  "Hero": {
+    "badge": "National Office for Water and Sanitation",
+    "titleLine1": "Water, our mission.",
+    "titleAccent": "Your future,",
+    "titleLine2": "our commitment.",
+    "subtitle": "We ensure the production and distribution of drinking water and sanitation throughout Djibouti. Access your services online.",
+    "clientArea": "Client Area"
+  },
+  "QuickActions": {
+    "heading": "I want to...",
+    "subscribe": "Open an account",
+    "reportLeak": "Report a leak",
+    "trackRequest": "Track a request"
+  },
+  "Chiffres": {
+    "title": "ONEAD in figures",
+    "subtitle": "National infrastructure serving every Djiboutian citizen.",
+    "stationsPompage": "Pumping stations",
+    "reservoirs": "Storage reservoirs",
+    "reseauEau": "Drinking-water network",
+    "productionCapitale": "Capital-city production",
+    "dessalement": "Doraleh desalination",
+    "abonnes": "Active subscribers"
+  },
+  "APropos": {
+    "badge": "About ONEAD",
+    "title": "Serving water in the Republic of Djibouti",
+    "p1": "The National Office for Water and Sanitation of Djibouti is a Public Establishment of an Industrial and Commercial nature (EPIC), created by Law No. 145/AN/06 in 2006, from the merger of ONED and ONAS.",
+    "p2": "Our mission: to produce and distribute drinking water and provide sanitation for all citizens, across the entire national territory.",
+    "facts": {
+      "creation": "Established (EPIC)",
+      "regions": "Regions covered",
+      "reseau": "Drinking-water network",
+      "plan": "Transformation plan"
+    }
+  },
+  "Services": {
+    "title": "Our services",
+    "subtitle": "Modern, accessible services for all Djiboutians."
+  },
+  "BonsGestes": {
+    "title": "Good habits",
+    "subtitle": "Adopt water-saving habits to preserve this precious resource and reduce your bill.",
+    "economie": "Savings:"
+  },
+  "Actualites": {
+    "title": "News & Alerts",
+    "subtitle": "Stay informed about the latest news from ONEAD."
+  },
+  "Contact": {
+    "title": "Contact us",
+    "subtitle": "Our teams and agencies are at your service across the entire national territory.",
+    "phone": "Phone",
+    "email": "Email",
+    "siege": "Head office",
+    "cta": "Go to my Client Area"
+  },
+  "CTA": {
+    "title": "Access your client area",
+    "subtitle": "Your customer account is available from the ONEAD client area.",
+    "clientArea": "Client Area",
+    "contactUs": "Contact us"
+  },
+  "News": {
+    "heroTitle": "News & Alerts",
+    "heroSubtitle": "Stay informed about works, scheduled outages and news from ONEAD.",
+    "tabs": {
+      "news": "General News",
+      "infoReseau": "Network Info & Works"
+    },
+    "meteo": {
+      "title": "Resource Status: Moderate Alert Level",
+      "text": "Owing to the arid climate and groundwater levels, we call for responsible water use. See our water-saving tips on the home page.",
+      "planActif": "Water-Saving Plan Active"
+    },
+    "searchLabel": "Search for news",
+    "searchPlaceholder": "Search for news…",
+    "filters": {
+      "all": "All",
+      "projet": "Project",
+      "maintenance": "Maintenance",
+      "coupure": "Outage",
+      "qualite": "Quality",
+      "institutionnel": "Institutional"
+    },
+    "zonesAll": "All areas",
+    "zoneFilterLabel": "Filter by area",
+    "empty": {
+      "title": "No news matches",
+      "hint": "Try other keywords or reset the filters.",
+      "noneTitle": "No news for now",
+      "noneHint": "News published by ONEAD will appear here."
+    },
+    "count": "{count, plural, one {# news item} other {# news items}} · page {page} / {total}",
+    "typeLabels": {
+      "maintenance": "Maintenance",
+      "coupure": "Outage",
+      "projet": "Project",
+      "qualite": "Quality",
+      "institutionnel": "Institutional",
+      "default": "News"
+    },
+    "infoReseau": {
+      "searchTitle": "Are there works on my street?",
+      "searchHint": "Enter your neighbourhood or town to check whether any water outages or maintenance works are planned in your area.",
+      "searchPlaceholder": "e.g. Balbala, Djibouti City, Arta...",
+      "searchBtn": "Search",
+      "statusLabel": "Area status:",
+      "noIncident": "No incidents or works reported in this area.",
+      "dateLabel": "Date:",
+      "currentWorks": "Ongoing Works & Disruptions",
+      "startDate": "Start date:",
+      "networkStatusTitle": "Overall network status",
+      "unplannedTitle": "An unplanned outage?",
+      "unplannedText": "If you notice a water interruption not listed above, please report it immediately via your Client Area or contact our emergency service.",
+      "emergency": "ONEAD Emergency: {telephone}"
+    }
+  },
+  "ActuDetail": {
+    "allNews": "All news",
+    "backToNews": "Back to news",
+    "clientArea": "Client Area",
+    "typeLabels": {
+      "actualite": "News",
+      "visite": "Visit",
+      "inauguration": "Inauguration",
+      "forum": "Forum",
+      "maintenance": "Maintenance",
+      "coupure": "Outage",
+      "projet": "Project",
+      "qualite": "Quality",
+      "institutionnel": "Institutional",
+      "alerte": "Alert",
+      "evenement": "Event",
+      "communique": "Press release",
+      "recrutement": "Recruitment",
+      "appel-offres": "Tender",
+      "default": "News"
+    }
+  },
+  "AboutPage": {
+    "heroTitle": "About ONEAD",
+    "heroSubtitle": "{nom} — Serving Djiboutian citizens since 2006.",
+    "historyTitle": "Our history",
+    "p1": "The <b>{nom} ({sigle})</b> is a <b>{statut}</b>, established by <b>{creation}</b>.",
+    "p2": "ONEAD provides integrated management of the water cycle: production, treatment and distribution of drinking water, and the collection and treatment of wastewater across the entire national territory.",
+    "p3": "ONEAD operates under the supervision of the <b>{tutelle}</b>.",
+    "p4": "Under the leadership of <b>{directeur}</b>, {titre}, the office is steering the <b>{plan}</b> strategic plan to modernise the entire water sector in Djibouti.",
+    "cards": {
+      "siege": "Head office",
+      "statut": "Legal status",
+      "direction": "General Management",
+      "tutelle": "Supervision",
+      "app": "Mobile App"
+    },
+    "dgMessageTitle": "A word from the Director General",
+    "structureTitle": "Organisational structure",
+    "missionsTitle": "Our main missions",
+    "missions": {
+      "production": {
+        "title": "Drinking-water production",
+        "desc": "Operation of 11 pumping stations, 3 water towers and the Doraleh desalination plant (45,000 m³/day)."
+      },
+      "distribution": {
+        "title": "Network distribution",
+        "desc": "Management of more than 600 km of distribution network to deliver drinking water across the country's 7 regions."
+      },
+      "qualite": {
+        "title": "Quality & WHO Compliance",
+        "desc": "Regular bacteriological and physico-chemical testing. Compliance with WHO international standards."
+      },
+      "clientele": {
+        "title": "Customer management",
+        "desc": "Sales, billing, collection and contract management for around 57,083 subscribers."
+      },
+      "assainissement": {
+        "title": "Sanitation",
+        "desc": "Collection and treatment of wastewater via the Douda (80,000 PE) and Balbala treatment plants."
+      },
+      "modernisation": {
+        "title": "Modernisation (ONEAD 2035)",
+        "desc": "Strategic transformation with Veolia/Seureca: digitalisation, loss reduction and capacity building."
+      }
+    },
+    "partnersTitle": "Our partners",
+    "valuesTitle": "Vision 2040",
+    "values": {
+      "servicePublic": {
+        "title": "Public service",
+        "desc": "Water is a fundamental right for every Djiboutian citizen."
+      },
+      "transparence": {
+        "title": "Transparency",
+        "desc": "Clear billing, accessible data, a relationship of trust."
+      },
+      "durabilite": {
+        "title": "Sustainability",
+        "desc": "Desalination, water reuse and environmental protection."
+      },
+      "innovation": {
+        "title": "Innovation",
+        "desc": "ONEAD Mobile, digitalisation and the AEX contract with Veolia."
+      }
+    }
+  },
+  "ServicesPage": {
+    "heroTitle": "Our services",
+    "heroSubtitle": "Modern, accessible services for all citizens and businesses in Djibouti.",
+    "items": {
+      "eau": {
+        "title": "Drinking water",
+        "desc": "Production, treatment and distribution of drinking water compliant with WHO standards. 11 pumping stations, 32 reservoirs, 1,140 km of network."
+      },
+      "assainissement": {
+        "title": "Liquid sanitation",
+        "desc": "Collection, transport and treatment of wastewater. Network of collectors, pumping stations and treatment plants."
+      },
+      "branchements": {
+        "title": "New connections",
+        "desc": "Connection to the drinking-water and sanitation networks. Technical study, quote, delivery and commissioning."
+      },
+      "controle": {
+        "title": "Quality control",
+        "desc": "Regular bacteriological and physico-chemical testing. Accredited laboratory, compliance with national and international standards."
+      },
+      "facturation": {
+        "title": "Billing",
+        "desc": "Meter readings, monthly billing and payment at our agencies. Your account is available from the ONEAD client area."
+      },
+      "maintenance": {
+        "title": "Maintenance & Interventions",
+        "desc": "Leak repairs, meter replacement, preventive and corrective maintenance across the country."
+      },
+      "client": {
+        "title": "Customer service",
+        "desc": "Phone support, online contact form and 7 regional agencies at your service."
+      }
+    },
+    "ctaTitle": "Need a service?",
+    "ctaSubtitle": "Log in to your client area or contact us with any request."
+  },
+  "ProjectsPage": {
+    "heroTitle": "Our major projects",
+    "heroSubtitle": "Major investments to secure Djibouti's water future and modernise national infrastructure.",
+    "infra": {
+      "stations": "Pumping stations",
+      "reservoirs": "Reservoirs",
+      "production": "Capital-city production",
+      "dessalement": "Doraleh desalination"
+    },
+    "listTitle": "Ongoing & completed projects",
+    "projetPhare": "Flagship project",
+    "partnersTitle": "Partners & funders",
+    "partnersSubtitle": "ONEAD's projects are delivered with the support of international partners."
+  },
+  "ContactPage": {
+    "heroTitle": "Contact us",
+    "heroSubtitle": "Our team is on hand to answer all your questions.",
+    "formTitle": "Send us a message",
+    "fields": {
+      "name": "Full name",
+      "namePlaceholder": "Ahmed Ali",
+      "phone": "Phone",
+      "phonePlaceholder": "77 XX XX XX",
+      "email": "Email",
+      "emailPlaceholder": "ahmed@example.dj",
+      "subject": "Subject",
+      "message": "Message",
+      "messagePlaceholder": "Describe your request..."
+    },
+    "subjects": {
+      "info": "Information request",
+      "branchement": "New connection",
+      "reclamation": "Complaint",
+      "qualite": "Water quality",
+      "partenariat": "Partnership",
+      "autre": "Other"
+    },
+    "send": "Send",
+    "sent": "✓ Message sent!",
+    "sending": "Sending…",
+    "sentText": "Thank you, your message has been forwarded to our team.",
+    "sendError": "Sending failed. Please try again or contact us by phone.",
+    "sendLimit": "Too many messages sent. Please try again later.",
+    "infoTitle": "Information",
+    "cards": {
+      "address": "Address",
+      "phone": "Phone",
+      "communication": "Communication Department",
+      "email": "Email",
+      "web": "Web & App",
+      "hours": "Opening hours"
+    },
+    "hoursWeek": "Sun — Thu: 7:30 a.m. — 2:30 p.m.",
+    "hoursWeekend": "Fri — Sat: Closed",
+    "mobileStore": "ONEAD Mobile (Play Store / App Store)",
+    "agenciesTitle": "Our regional agencies",
+    "mapHint": "Click an agency to locate it on the map.",
+    "mapOpen": "Open larger map",
+    "mapLabel": "Location map: {agence}"
+  },
+  "Pagination": {
+    "label": "Pagination",
+    "prev": "Previous",
+    "next": "Next",
+    "prevAria": "Previous page",
+    "nextAria": "Next page",
+    "pageAria": "Page {page}"
+  },
+  "AlertTicker": {
+    "label": "Alerts",
+    "regionLabel": "ONEAD alerts and information",
+    "alerte": "Alert",
+    "info": "Info",
+    "perturbation": "Disruption",
+    "coupure": "Outage"
+  },
+  "Nav": {
+    "groups": {
+      "home": "Home",
+      "onead": "ONEAD",
+      "services": "Services",
+      "inforeseau": "Network Info",
+      "aide": "Help"
+    },
+    "items": {
+      "apropos": {
+        "label": "About",
+        "desc": "Our history, missions and governance"
+      },
+      "projets": {
+        "label": "Our projects",
+        "desc": "ONEAD's major works"
+      },
+      "plan2035": {
+        "label": "2035 Plan",
+        "desc": "The transformation strategy to 2035"
+      },
+      "partenaires": {
+        "label": "Our partners",
+        "desc": "Funders and technical support"
+      },
+      "services": {
+        "label": "Our services",
+        "desc": "Drinking water, sanitation, connections"
+      },
+      "qualite": {
+        "label": "Water quality",
+        "desc": "Testing, WHO compliance and bulletins"
+      },
+      "branchements": {
+        "label": "New connections",
+        "desc": "Request a network connection"
+      },
+      "coupures": {
+        "label": "Outages & interventions",
+        "desc": "Network status and ongoing works"
+      },
+      "actualites": {
+        "label": "News & alerts",
+        "desc": "The latest information from ONEAD"
+      },
+      "faq": {
+        "label": "FAQ",
+        "desc": "Answers to frequently asked questions"
+      },
+      "contact": {
+        "label": "Contact us",
+        "desc": "Phone, email and regional agencies"
+      },
+      "fuite": {
+        "label": "Report a leak",
+        "desc": "Alert our technical teams"
+      },
+      "gouvernance": {
+        "label": "Governance",
+        "desc": "Status, supervision and organisation"
+      },
+      "marches": {
+        "label": "Public procurement",
+        "desc": "Tenders and procedures"
+      },
+      "publications": {
+        "label": "Publications",
+        "desc": "Reports, bulletins and documents"
+      },
+      "medias": {
+        "label": "Media library",
+        "desc": "Photos, galleries and visual assets"
+      },
+      "identite": {
+        "label": "Visual identity",
+        "desc": "Official logos, colours and brand guidelines"
+      }
+    },
+    "clientArea": "Client Area",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "logoAria": "ONEAD — back to home",
+    "orgFull": "National Office for Water and Sanitation of Djibouti",
+    "institutionnel": "Institutional"
+  },
+  "KitMedia": {
+    "cardTitle": "Visual identity & media kit",
+    "cardDesc": "Official logos, colour palette and brand guidelines to download.",
+    "cardCta": "Open the media kit",
+    "heroBadge": "Visual identity",
+    "heroTitle": "Media kit & brand guidelines",
+    "heroSubtitle": "Official logos, palette, typography and usage rules of the ONEAD brand.",
+    "print": "Printable version (PDF)",
+    "logosTitle": "Official logos",
+    "logosHint": "High-resolution PNG files. Keep the logo's proportions and clear space.",
+    "download": "Download",
+    "horizontal": "Horizontal logo",
+    "vertical": "Vertical logo",
+    "icon": "Icon only",
+    "color": "Colour",
+    "white": "White monochrome",
+    "black": "Black monochrome",
+    "colorsTitle": "Colour palette",
+    "colorsHint": "Official hexadecimal codes. Green must not be used for text on a white background.",
+    "roleBlue": "Primary blue — water",
+    "roleBlueDark": "Deep blue — hovers",
+    "roleAzur": "Azure — accents",
+    "roleGreen": "Green — sanitation",
+    "roleGreenDark": "Deep green — text",
+    "roleNavy": "Navy — dark backgrounds",
+    "typoTitle": "Typography",
+    "typoBody": "The official typeface is Inter (weights 100 to 900).",
+    "usageTitle": "Usage rules",
+    "usage1": "Keep the logo's proportions — never stretch or distort it.",
+    "usage2": "Preserve clear space around the logo.",
+    "usage3": "On dark backgrounds, use the white monochrome version.",
+    "usage4": "Do not recolour the logo outside the official palette.",
+    "note": "For specific requests (vector formats, press materials), contact ONEAD's Communication Department."
+  },
+  "InfoReseau": {
+    "heroTitle": "Network Info — Outages & interventions",
+    "heroSubtitle": "Track the water network status, scheduled outages and ongoing interventions across the territory in real time.",
+    "badge": "Network status",
+    "networkTitle": "Network status by area",
+    "networkSubtitle": "Supply situation across the areas covered by ONEAD.",
+    "statuts": {
+      "normal": "Normal",
+      "travaux": "Works in progress",
+      "coupure": "Scheduled outage"
+    },
+    "interventionsTitle": "Outages & interventions",
+    "interventionsSubtitle": "Ongoing and upcoming interventions on the network.",
+    "fields": {
+      "zone": "Area",
+      "cause": "Cause",
+      "start": "Start",
+      "end": "Estimated restoration",
+      "date": "Date"
+    },
+    "none": "No interventions reported",
+    "noneZone": "No outages or works in this area.",
+    "updated": "Updated",
+    "emergencyTitle": "An unplanned outage?",
+    "emergencyText": "If you notice a water interruption not listed above, report it immediately.",
+    "emergencyCta": "ONEAD Emergency: {telephone}"
+  },
+  "Faq": {
+    "heroTitle": "Frequently asked questions",
+    "heroSubtitle": "Answers to the most common questions about our services, billing and water quality.",
+    "badge": "Help",
+    "items": [
+      {
+        "q": "Comment demander un nouveau branchement au réseau d'eau ?",
+        "a": "Rendez-vous dans l'une de nos agences régionales muni d'une pièce d'identité et d'un justificatif de propriété ou de location. Une étude technique est réalisée, puis un devis vous est remis avant la réalisation du raccordement."
+      },
+      {
+        "q": "How do I pay my water bill?",
+        "a": "You can pay your bill at any of our agencies. Your customer account is also available from the ONEAD client area."
+      },
+      {
+        "q": "Que faire en cas de coupure d'eau ?",
+        "a": "Consultez d'abord la page Info-Réseau : les coupures programmées et interventions y sont annoncées par zone. S'il s'agit d'une coupure imprévue, contactez le service d'urgence au 21 35 31 07."
+      },
+      {
+        "q": "L'eau du robinet est-elle potable ?",
+        "a": "Oui. L'ONEAD réalise chaque mois des analyses bactériologiques et physico-chimiques conformes aux recommandations de l'OMS. Les résultats sont publiés dans le bulletin Qualité de l'eau, téléchargeable sur le site."
+      },
+      {
+        "q": "Comment signaler une fuite sur le réseau ?",
+        "a": "Signalez toute fuite visible sur la voie publique via l'Espace Client ou par téléphone. Une intervention est planifiée dans les meilleurs délais pour limiter les pertes d'eau."
+      },
+      {
+        "q": "Comment est calculée ma facture ?",
+        "a": "La facture dépend de votre consommation (relevée au compteur) et de la tranche de consommation applicable, à laquelle s'ajoute la redevance d'assainissement."
+      }
+    ],
+    "stillHelp": "Didn't find your answer?",
+    "contactCta": "Contact us"
+  },
+  "Gouvernance": {
+    "badge": "Institutional framework",
+    "heroTitle": "Governance",
+    "heroSubtitle": "Status, legal framework and organisation of ONEAD, a public establishment serving all Djiboutians.",
+    "legalTitle": "Status & legal framework",
+    "labels": {
+      "statut": "Status",
+      "creation": "Established",
+      "organisation": "Organisation",
+      "tutelle": "Supervision"
+    },
+    "decret": "Decree No. 2007-0129/PR/MAEM",
+    "schemaTitle": "Governance structure",
+    "schema": {
+      "ca": {
+        "title": "Board of Directors",
+        "desc": "Sets the strategy, approves the budget and the Office's major decisions."
+      },
+      "dg": {
+        "title": "General Management",
+        "desc": "Implements the strategy and steers all directorates."
+      },
+      "directions": {
+        "title": "Directorates & services",
+        "desc": "Handle day-to-day technical, commercial and administrative operations."
+      }
+    },
+    "orgTitle": "Directorate organisation chart",
+    "orgSubtitle": "Directorates structure ONEAD's work, complemented by services attached to General Management.",
+    "chart": {
+      "title": "Full organisation chart",
+      "subtitle": "The Office's hierarchical structure, from the Board of Directors down to operational services.",
+      "ca": "Board of Directors",
+      "caSub": "Strategic and budgetary oversight",
+      "dg": "Director General",
+      "transverseLabel": "Departments reporting to General Management",
+      "transverse": {
+        "info": "IT Department",
+        "juridique": "Legal Department",
+        "appro": "Procurement Department",
+        "comm": "Communication Department"
+      },
+      "dir": {
+        "DETE": {
+          "nom": "Water Technical Operations Department",
+          "svc": {
+            "prod": "Production Service",
+            "distrib": "Distribution Service",
+            "gen": "General Services"
+          }
+        },
+        "DETA": {
+          "nom": "Sanitation Technical Operations Department",
+          "svc": {
+            "stations": "Stations operation & maintenance",
+            "reseaux": "Networks operation & maintenance"
+          }
+        },
+        "DEP": {
+          "nom": "Studies and Projects Department",
+          "svc": {
+            "etudes": "Studies, control & planning",
+            "bureau": "Projects office"
+          }
+        },
+        "DC": {
+          "nom": "Commercial Department",
+          "svc": {
+            "commercial": "Commercial Service"
+          }
+        },
+        "DRH": {
+          "nom": "Human Resources Department",
+          "svc": {
+            "rh": "Human Resources Service"
+          }
+        },
+        "AC": {
+          "nom": "Accounting Office",
+          "svc": {
+            "budget": "Budget & finance",
+            "compta": "General accounting",
+            "treso": "Customer treasury",
+            "matiere": "Materials accounting",
+            "recouvrement": "Collections Service"
+          }
+        }
+      }
+    },
+    "attachedTitle": "Services attached to General Management",
+    "attached": {
+      "info": {
+        "nom": "IT Department",
+        "role": "Information systems, digitalisation and business applications"
+      },
+      "juridique": {
+        "nom": "Legal Department",
+        "role": "Legal affairs, procurement and disputes"
+      }
+    },
+    "dgTitle": "General Management"
+  },
+  "MarchesPublics": {
+    "badge": "Transparency & public procurement",
+    "heroTitle": "Public Procurement & Tenders",
+    "heroSubtitle": "ONEAD awards its contracts in compliance with the rules of transparency and competition.",
+    "frameworkTitle": "Framework & transparency",
+    "frameworkText": "ONEAD's contracts are awarded in accordance with national public-procurement regulations, under the oversight of the National Public Procurement Commission (CNMP). Publication of notices, equal treatment of bidders and traceability of procedures are its guiding principles.",
+    "howTitle": "How to take part",
+    "steps": {
+      "retrait": {
+        "title": "1. Obtain the file",
+        "desc": "Obtain the tender file from the Directorate of Studies and Projects or via the official portals.",
+        "detail": "The consultation file (specifications, rules, appendices) can be downloaded directly from each notice page below. In-person pickup at the Directorate of Studies and Projects during opening hours. Contact: {email}."
+      },
+      "preparation": {
+        "title": "2. Prepare your bid",
+        "desc": "Put together your technical and financial bid in accordance with the consultation rules.",
+        "detail": "Prepare a bid fully compliant with the consultation rules. Check the list of required documents shown on the relevant notice page."
+      },
+      "depot": {
+        "title": "3. Submission",
+        "desc": "Submit your sealed bid before the deadline stated in the notice.",
+        "detail": "Submit your sealed bid before the deadline stated on the notice, at the indicated address. Any bid received after the deadline is rejected."
+      }
+    },
+    "listTitle": "Tender notices",
+    "listSubtitle": "ONEAD's current consultations. Notices are also published on the official portals below.",
+    "fields": {
+      "object": "Subject",
+      "funding": "Funding",
+      "deadline": "Deadline",
+      "status": "Status"
+    },
+    "statuts": {
+      "ouvert": "Open",
+      "clos": "Closed",
+      "attribue": "Awarded"
+    },
+    "consult": "View",
+    "empty": {
+      "title": "No tender notice currently open",
+      "hint": "No consultation is open at the moment. Upcoming notices will be published here and on the official portals below."
+    },
+    "avis": [],
+    "externalTitle": "Official resources",
+    "external": {
+      "national": "National public procurement portal",
+      "onead": "Tender notices — onead.dj",
+      "email": "Procurement contact"
+    },
+    "detail": {
+      "back": "Back to notices",
+      "reference": "Reference",
+      "type": "Contract type",
+      "publishedOn": "Published on",
+      "dossierTitle": "Consultation file",
+      "download": "Download",
+      "noDossier": "The file will be available on this page soon.",
+      "piecesTitle": "Required documents",
+      "externalLink": "View the notice on the official portal"
+    },
+    "typeLabels": {
+      "travaux": "Works",
+      "fournitures": "Supplies",
+      "services": "Services",
+      "intellectuelles": "Intellectual services"
+    }
+  },
+  "Media": {
+    "badge": "Media library",
+    "heroTitle": "Media library",
+    "heroSubtitle": "Photos of projects, ceremonies, awareness campaigns and key moments of ONEAD.",
+    "viewerLabel": "Image viewer",
+    "close": "Close",
+    "prev": "Previous",
+    "next": "Next",
+    "wip": "Media library is being expanded",
+    "watch": "Watch on YouTube",
+    "albumsHeading": "Albums",
+    "allMedia": "Other media",
+    "items": "item(s)",
+    "backToMedia": "Back to media library",
+    "empty": {
+      "title": "The media library will be filled soon",
+      "hint": "Photos published by ONEAD will appear here."
+    }
+  },
+  "Publications": {
+    "badge": "Documentation",
+    "heroTitle": "Publications & Documentation",
+    "heroSubtitle": "ONEAD's reports, bulletins and reference documents.",
+    "download": "Download",
+    "example": "Coming soon",
+    "exampleTip": "Document being prepared by ONEAD — coming soon for download.",
+    "themes": {
+      "rapports": {
+        "title": "Reports & performance",
+        "docs": [
+          {
+            "title": "Rapport d'activité 2025",
+            "desc": "Bilan annuel des activités et résultats de l'Office.",
+            "type": "PDF",
+            "date": "2025"
+          },
+          {
+            "title": "Rapport de performance PROSPERO — 7 KPIs",
+            "desc": "Suivi des indicateurs contractuels (AFD / Union Européenne).",
+            "type": "PDF",
+            "date": "2025"
+          }
+        ]
+      },
+      "qualite": {
+        "title": "Water quality",
+        "docs": [
+          {
+            "title": "Bulletin de la qualité de l'eau — Juin 2026",
+            "desc": "Résultats des analyses par zone, conformité OMS.",
+            "type": "PDF",
+            "date": "Juin 2026"
+          }
+        ]
+      },
+      "marches": {
+        "title": "Public procurement",
+        "docs": [
+          {
+            "title": "Dossier-type d'appel d'offres",
+            "desc": "Modèle de règlement de consultation et pièces administratives.",
+            "type": "PDF",
+            "date": "2026"
+          }
+        ]
+      },
+      "pratiques": {
+        "title": "Procedures & practical documents",
+        "docs": [
+          {
+            "title": "Formulaire de branchement neuf",
+            "desc": "Demande de raccordement neuf au réseau d'eau potable.",
+            "type": "PDF",
+            "date": "2026"
+          },
+          {
+            "title": "Contrat de vente d'eau",
+            "desc": "Contrat d'abonnement et de fourniture d'eau potable.",
+            "type": "PDF",
+            "date": "2026"
+          },
+          {
+            "title": "Contrat de dépotage et vidange",
+            "desc": "Dépotage et vidange des eaux usées (assainissement autonome).",
+            "type": "PDF",
+            "date": "2026"
+          }
+        ]
+      }
+    }
+  },
+  "Assistant": {
+    "name": "NEA",
+    "online": "ONEAD Assistant · Online",
+    "greeting": "Hello, I'm {nom}. Ask your question.",
+    "placeholder": "Your question…",
+    "send": "Send",
+    "open": "{nom} — open the assistant",
+    "close": "Close",
+    "fallback": "I don't know the answer to that yet. Please contact ONEAD by phone or e-mail.",
+    "choice": "Your question may concern several topics. Which one do you mean?",
+    "related": "Related questions",
+    "helpful": "Was this answer helpful?",
+    "yes": "Yes",
+    "no": "No",
+    "thanks": "Thank you for your feedback."
+  }
+}

@@ -1,0 +1,7 @@
+# Les scripts et configs de la stack souveraine sont exécutés DANS des conteneurs Linux
+# (Kong/dash, Postgres init, etc.). Forcer LF pour éviter que git autocrlf (Windows) ne les
+# checkoute en CRLF → ce qui casse Kong ("Syntax error ... expecting then"). Cf. incident 2026-11-24.
+souverain/**/*.sh   text eol=lf
+souverain/**/*.sql  text eol=lf
+souverain/**/*.yml  text eol=lf
+souverain/**/*.mjs  text eol=lf
